@@ -1,9 +1,9 @@
 <p align="center"><img src="./assets/header.svg" width="100%" alt="SOLOIST, AI-assisted developer from Bhutan" /></p>
 
-<p align="center">I build things to understand how they work. I use AI as a development partner,<br />and I care about the code and systems underneath it.</p>
+<p align="center">I build things to understand how they work. I use AI as a development partner,<br />and I work to understand the code and systems behind what I build.</p>
 
-<h2 align="center">Things I’ve built</h2>
-<p align="center"><sub>Tap a card to try it live</sub></p>
+<h2 align="center">Selected Projects</h2>
+<p align="center"><sub>Explore the projects</sub></p>
 
 <p align="center">
   <a href="https://rjr12-blip.github.io/drukma-ai/"><img src="./assets/drukma.svg" width="400" alt="Open DRUKMA AI" /></a>
@@ -14,7 +14,7 @@
 
 <p align="center">Source code: <a href="https://github.com/rjr12-blip/drukma-ai">DRUKMA AI</a>, <a href="https://github.com/rjr12-blip/straw-hat-portfolio-builder">Portfolio Builder</a>, <a href="https://github.com/rjr12-blip/annie-universe">Annie Universe</a>, <a href="https://github.com/rjr12-blip/JACK-FROST-BIO">Jack Frost Bio</a></p>
 
-<h2 align="center">Toolbox</h2>
+<h2 align="center">Technologies &amp; Tools</h2>
 <p align="center"><img src="https://skillicons.dev/icons?i=html,css,js,ts,react,tailwind,py,supabase,cloudflare,git,linux,kali&perline=6" alt="HTML, CSS, JavaScript, TypeScript, React, Tailwind, Python, Supabase, Cloudflare, Git, Linux, Kali" /></p>
 <p align="center">Now learning secure web architecture and ethical hacking.</p>
 
